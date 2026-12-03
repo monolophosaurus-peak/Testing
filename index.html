@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>No Warning</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="c" width="960" height="600"></canvas>
+  <div id="dialog"><div id="dInner"><div id="dName"></div><div id="dText"></div><div id="dHint">click / space</div></div></div>
+  <button id="skipBtn">Skip</button>
+  <div id="touchUi"><button id="pauseBtn">II</button><button id="reloadBtn">Reload</button></div>
+  <div id="fade"></div>
+
+  <div class="screen show" id="title">
+    <h1>NO WARNING</h1>
+    <p class="small">a christmas bounce back story</p>
+    <button id="playBtn">Play</button>
+    <button id="howBtn">How to play</button>
+  </div>
+
+  <div class="screen" id="howto">
+    <h2>How to play</h2>
+    <div class="controls">
+      <b>Mouse</b><span>aim</span>
+      <b>Click</b><span>throw a snowball (hold for rapid fire)</span>
+      <b>Phone</b><span>tap to throw, hold for rapid fire, buttons to pause + reload</span>
+      <b>R</b><span>reload</span>
+      <b>Esc / P</b><span>pause (skips cutscenes)</span>
+      <b>M</b><span>mute</span>
+    </div>
+    <p>Hit a jester and it bounces back. Survive until the fair clock hits midnight.<br>
+    In the boss fight, shoot its ornaments to bounce them back into its face.</p>
+    <button id="howBack">Back</button>
+  </div>
+
+  <div class="screen" id="pause">
+    <h2>Paused</h2>
+    <button id="resumeBtn">Resume</button>
+    <button id="restartBtn">Restart this part</button>
+    <button id="howBtn2">How to play</button>
+    <button id="quitBtn">Quit to title</button>
+  </div>
+
+  <div class="screen" id="win">
+    <h2>MERRY CHRISTMAS</h2>
+    <p id="winStats"></p>
+    <button id="againBtn">Play again</button>
+    <button id="winTitleBtn">Title</button>
+  </div>
+
+  <button id="muteBtn">Sound: on</button>
+</div>
+<div id="rotate"><div>
+  <p style="font-size:44px">&#8635;</p>
+  <p>Turn your phone sideways</p>
+  <p class="small">or tap to play anyway</p>
+</div></div>
+
+<script src="script.js"></script>
+</body>
+</html>
